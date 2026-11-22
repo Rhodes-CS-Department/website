@@ -10,8 +10,8 @@ Most resources are housed in Briggs Hall, which was renovated in 2018.
 
 The computer science department maintains a Linux computer lab in Briggs 013, which is open to all students.
 The lab contains 13 workstations running Ubuntu Linux. Seven of these machines are equipped with Altera
-FPGA development boards for use in COMP 231. Students enrolled in COMP 231 have priority access to these
-machines. Other CS systems classes also use the same Linux environment, so students in COMP 251 or
+FPGA development boards for use in COMP 231. **Students enrolled in COMP 231 have priority access to these
+machines**. Other CS systems classes also use the same Linux environment, so students in COMP 251 or
 other upper-level systems classes may also use these machines.
 
 Students can access the Linux environment remotely by connecting to `cslogin.arc.rhodes.edu` via SSH. You
@@ -22,7 +22,7 @@ More information on using these machines can be found in the [CS Academic/Resear
 ## Linux Cluster
 
 Thanks to a National Science Foundation grant authored by principal investigator 
-Dr. Brian Larkins, the department has built a supercomputer cluster that students
+Dr. Brian Larkins, the department has built lotus, a supercomputer cluster that students
 and faculty can use for research projects.
 
 The cluster system supports both high-performance and high-throughput workloads

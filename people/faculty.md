@@ -42,9 +42,9 @@ hideheading: false
                 <h4>Brian Larkins</h4>
                 <span>Associate Professor, Chair</span>
                 <p>Ph.D., The Ohio State University</p>
-                <p>Research interests: parallel programming, programming languages, network security.</p>
+                <p>Research interests: parallel and high-performance computing, parallel programming models, runtime systems, computer science education.</p>
                 <p>Office: Briggs 213</p>
-				<p><a href="mailto:larkinsb@rhodes.edu">Email</a> | <a href="https://www.rhodes.edu/bio/d-brian-larkins">Website</a></p>
+				<p><a href="mailto:larkinsb@rhodes.edu">Email</a> | <a href="https://www.rhodes.edu/bio/d-brian-larkins">Faculty Page</a> | <a href="https://brianlarkins.github.io">Website</a></p>
               </div>
             </div>
           </div>
