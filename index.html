@@ -1,34 +1,361 @@
 ---
 layout: subpage-template
 title: Rhodes College Computer Science
-hideheading: true
+homepage: true
+
+# Hero photos: shown one at a time beside the text, fading to the next every 6 seconds.
+# Files are in assets/img/photos/ (1600px wide, metadata stripped); landscape photos
+# work best. With no hero_photos, the hero is text on a plain slate background.
+hero_photos:
+  - file: uk-enigma-demo.jpg
+    alt: Students watching a museum volunteer demonstrate an Enigma machine in England
+  - file: upe-induction.jpg
+    alt: New members of Upsilon Pi Epsilon, the computing honor society, at their induction
+  - file: sc23-students.jpg
+    alt: Rhodes students and faculty at the SC23 supercomputing conference in Denver
+  - file: uk-tnmoc-bombe.jpg
+    alt: Students looking at the rebuilt Turing Bombe at The National Museum of Computing
 ---
-# Welcome to Computer Science!
+{% include relbase.html %}
+<!-- ======= Hero ======= -->
+<section class="home-hero">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="{% if page.hero_photos %}col-lg-6{% else %}col-12{% endif %}">
+        <p class="eyebrow">Rhodes College &middot; Memphis, Tennessee</p>
+        <h1>Computer science in the context of a liberal arts education</h1>
+        <p class="lead">
+          A rigorous curriculum that blends theory and practice, taught by professors who are
+          dedicated teachers and active researchers. No prior experience is needed to start.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn-home" href="{{ relBase }}curriculum/overview.html#how-to-get-started">Take your first CS course</a>
+          <a class="btn-home btn-ghost" href="{{ relBase }}curriculum/major-and-minor.html">The major and minor</a>
+          <a class="btn-home btn-ghost" href="{{ relBase }}people/faculty.html">Meet the faculty</a>
+        </div>
+      </div>
+      {% if page.hero_photos %}
+      <div class="col-lg-6">
+        <div class="hero-photos">
+          {% for p in page.hero_photos %}
+          <img src="{{ relBase }}assets/img/photos/{{ p.file }}" alt="{{ p.alt }}"{% if forloop.first %} class="active"{% endif %}>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+  {% if page.hero_photos.size > 1 %}
+  <script>
+    /* Fade through the hero photos every 6 seconds (skipped if the visitor prefers reduced motion). */
+    (function () {
+      var imgs = document.querySelectorAll('.hero-photos img');
+      if (imgs.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var i = 0;
+      setInterval(function () {
+        imgs[i].classList.remove('active');
+        i = (i + 1) % imgs.length;
+        imgs[i].classList.add('active');
+      }, 6000);
+    })();
+  </script>
+  {% endif %}
+</section>
 
-Computer science at Rhodes College provides students the opportunity to study the world of technology, computation, and algorithmic thinking in the context of a liberal arts education.  We offer a rigorous curriculum that blends theory and practice to prepare students for future opportunities in industry or graduate school.  
+<!-- ======= Start here ======= -->
+<section class="start-here">
+  <div class="container">
+    <div class="row gy-4">
 
-Whether you're interested in majoring, minoring, or just exploring computer science in combination with another field, you'll find courses here that will empower you to leverage computational thinking to make a difference in the world. 
+      <div class="col-lg-4">
+        <div class="start-card">
+          <i class="bi bi-compass card-icon"></i>
+          <h3>Prospective students</h3>
+          <p>No prior experience is required. Most students begin with COMP 141, an introduction to programming in Python.</p>
+          <ul>
+            <li><a href="{{ relBase }}curriculum/overview.html#how-to-get-started">How to get started <i class="bi bi-chevron-right"></i></a></li>
+            <li><a href="{{ relBase }}curriculum/major-and-minor.html">The major and minor <i class="bi bi-chevron-right"></i></a></li>
+            <li><a href="{{ relBase }}curriculum/plans.html">Sample four-year plans <i class="bi bi-chevron-right"></i></a></li>
+            <li><a href="{{ relBase }}curriculum/study-abroad.html">Study abroad <i class="bi bi-chevron-right"></i></a></li>
+          </ul>
+        </div>
+      </div>
 
-In our department, you'll find:
+      <div class="col-lg-4">
+        <div class="start-card">
+          <i class="bi bi-journal-code card-icon"></i>
+          <h3>Current students</h3>
+          <p>Course schedules, help with your coursework, and the computing resources and clubs that go with them.</p>
+          <ul>
+            <!-- Update each term, along with the schedule links in the nav menu. -->
+            <li><a href="{{ relBase }}curriculum/spring-2027-schedule.html">Spring 2027 schedule <i class="bi bi-chevron-right"></i></a></li>
+            <li><a href="{{ relBase }}resources/tutoring-hours.html">Tutoring hours <i class="bi bi-chevron-right"></i></a></li>
+            <li><a href="{{ relBase }}resources/computing-resources.html">Computing resources and lotus <i class="bi bi-chevron-right"></i></a></li>
+            <li><a href="{{ relBase }}community/clubs.html">Clubs and student groups <i class="bi bi-chevron-right"></i></a></li>
+          </ul>
+        </div>
+      </div>
 
-- professors who are both dedicated teachers as well as active researchers, with numerous opportunities for students to get involved in cutting-edge research;
-- project-based classes that illustrate how to solve a variety of computational problems;
-- the chance to explore fields like artificial intelligence, bioinformatics, databases, distributed computing, high-performance computing, human-computer interaction, operating systems, machine learning, networking, programming languages, and robotics;
-- opportunities for study abroad in various countries around the world;
-- a large community of Rhodes computer science alumni with which to network;
-- the chance to combine computer science with other fields like biology, business, economics, languages, mathematics, music, and physics.
+      <div class="col-lg-4">
+        <div class="start-card">
+          <i class="bi bi-briefcase card-icon"></i>
+          <h3>Alumni and employers</h3>
+          <p>Hiring interns or graduates, or keeping in touch after graduation? We'd like to hear from you.</p>
+          <ul>
+            <li><a href="{{ relBase }}curriculum/internships.html">Internships <i class="bi bi-chevron-right"></i></a></li>
+            <li><a href="#outcomes">Where our graduates go <i class="bi bi-chevron-right"></i></a></li>
+            <li><a href="mailto:larkinsb@rhodes.edu">Email the department chair <i class="bi bi-chevron-right"></i></a></li>
+          </ul>
+        </div>
+      </div>
 
-Our graduates have gone onto careers in cybersecurity, game design, high-performance computing, database analytics, 
-and machine learning, as well as in software development and engineering at a wide variety of organizations.  Recent
-graduates have taken jobs with such companies as Amazon, Google, International Paper, Real Capital
-Analytics, Cook Systems International, Summit Engineering, St. Jude Children's Research Hospital, FedEx, 
-Axciom, IBM, The Vanguard Group, Information Systems Consultants, Memphis-Shelby County Schools, AutoZone, and ARGO
-Data Resource Corporation. The employment outlook for computer scientists 
-with liberal arts backgrounds is very strong.
+    </div>
+  </div>
+</section>
 
-Other recent graduates have pursued master's and doctoral degrees in computer science or 
-related disciplines at schools such as Brown University, Carnegie Mellon University, Duke University,
-Georgia Tech, Northeastern University, 
-the University of North Carolina,
-the University of Texas, the University of Utah, and Vanderbilt University.  
+<!-- ======= Why CS at Rhodes ======= -->
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>Why computer science at Rhodes</h2>
+      <p>
+        Whether you're interested in majoring, minoring, or just exploring computer science in
+        combination with another field, you'll find courses here that will empower you to use
+        computational thinking to make a difference in the world.
+      </p>
+    </div>
+    <div class="row gy-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="feature">
+          <i class="bi bi-lightbulb"></i>
+          <div>
+            <h4><a href="{{ relBase }}research/">Research with your professors</a></h4>
+            <p>Our faculty are dedicated teachers and active researchers, with many chances for students to get involved in their research.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="feature">
+          <i class="bi bi-code-square"></i>
+          <div>
+            <h4>Learn by building</h4>
+            <p>Project-based classes show how to solve a wide variety of computational problems.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="feature">
+          <i class="bi bi-diagram-3"></i>
+          <div>
+            <h4><a href="{{ relBase }}curriculum/courses.html">Breadth across the field</a></h4>
+            <p>Artificial intelligence, bioinformatics, databases, distributed and high-performance computing, human-computer interaction, machine learning, networking, operating systems, programming languages and robotics.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="feature">
+          <i class="bi bi-intersect"></i>
+          <div>
+            <h4>Computer science plus another field</h4>
+            <p>Combine computer science with biology, business, economics, languages, mathematics, music, physics and more.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="feature">
+          <i class="bi bi-globe2"></i>
+          <div>
+            <h4><a href="{{ relBase }}curriculum/study-abroad.html">Study abroad</a></h4>
+            <p>Opportunities to study abroad in countries around the world.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="feature">
+          <i class="bi bi-people"></i>
+          <div>
+            <h4>A strong alumni network</h4>
+            <p>A large community of Rhodes computer science alumni to network with.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- ======= Only at Rhodes ======= -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <h2>Only at Rhodes</h2>
+      <p>A few of the things that make our department different.</p>
+    </div>
+
+    <!-- Maymester courses: photo cards linking to curriculum/maymesters.html -->
+    <div class="row gy-4">
+      <div class="col-lg-6">
+        <a class="travel-card" href="{{ relBase }}curriculum/maymesters.html#uk">
+          <img src="{{ relBase }}assets/img/photos/uk-bletchley-park-group.jpg" alt="Rhodes students in front of the mansion at Bletchley Park, England">
+          <div class="travel-body">
+            <span class="tag">COMP 105 &middot; United Kingdom</span>
+            <h3>Maymester in the United Kingdom</h3>
+            <p>Visits have included Bletchley Park, The National Museum of Computing and the Centre for Computing History in Cambridge.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-6">
+        <a class="travel-card" href="{{ relBase }}curriculum/maymesters.html#japan">
+          <img src="{{ relBase }}assets/img/photos/japan-teamlab.jpg" alt="Visitors inside a digital art installation at teamLab in Tokyo">
+          <div class="travel-body">
+            <span class="tag">COMP 106 &middot; Japan &middot; New</span>
+            <h3>Maymester in Japan</h3>
+            <p>New for 2027: COMP 106, Robotics in Japan, based in Tokyo. No prerequisites, and it satisfies F6. Apply by March 5, 2027.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="row gy-4 mt-1">
+      <div class="col-md-6 col-lg-4">
+        <div class="distinct-card">
+          <div class="distinct-media"><i class="bi bi-hdd-rack"></i></div>
+          <div class="distinct-body">
+            <h3>lotus</h3>
+            <p>Our NSF-funded research cluster: 2,112 cores, 11.6&nbsp;TB of memory and 350&nbsp;TB of storage, open to students for research projects.</p>
+            <a class="more" href="{{ relBase }}resources/computing-resources.html">Computing resources <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="distinct-card">
+          <div class="distinct-media"><i class="bi bi-patch-check"></i></div>
+          <div class="distinct-body">
+            <h3>Programs and proofs</h3>
+            <p>Write programs that carry their own proofs of correctness. COMP 367 teaches verified programming and formal proof in Agda.</p>
+            <a class="more" href="{{ relBase }}curriculum/comp367.html">About COMP 367 <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="distinct-card">
+          <div class="distinct-media"><i class="bi bi-headset-vr"></i></div>
+          <div class="distinct-body">
+            <h3>Virtual reality lab</h3>
+            <p>An NSF-funded virtual reality lab in Briggs Hall, with a motion-capture lab in McCoy Hall.</p>
+            <a class="more" href="{{ relBase }}resources/computing-resources.html#virtual-reality-lab">Computing resources <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- These three cards can take photos (of lotus, the VR lab, ...): replace the <i>
+         in .distinct-media with <img src="{{ relBase }}assets/img/photos/<file>.jpg" alt="..."> -->
+  </div>
+</section>
+
+<!-- ======= Student work (to come) =======
+     Senior seminar capstone projects and undergraduate research, as photo cards
+     linking to a full page. Waiting on photos and permission from the students. -->
+
+<!-- ======= News ======= -->
+{% assign news = site.news | sort: "date" | reverse %}
+{% if news.size > 0 %}
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>News and events</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        {% for item in news limit: 4 %}
+        {% if item.link %}{% if item.link contains "://" %}{% assign href = item.link %}{% else %}{% assign href = relBase | append: item.link %}{% endif %}{% else %}{% assign href = relBase | append: item.url | replace_first: "//", "/" %}{% endif %}
+        <article class="news-item">
+          <div class="news-date">
+            <span class="m">{{ item.date | date: "%b" }}</span>
+            <span class="d">{{ item.date | date: "%-d" }}</span>
+          </div>
+          <div>
+            <h3><a href="{{ href }}">{{ item.title }}</a></h3>
+            {% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
+          </div>
+        </article>
+        {% endfor %}
+        <p class="news-all"><a href="{{ relBase }}news/">All news <i class="bi bi-arrow-right"></i></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- ======= Outcomes ======= -->
+<section id="outcomes" class="outcomes">
+  <div class="container">
+    <div class="section-head">
+      <h2>Where our graduates go</h2>
+      <p>
+        Our graduates have gone on to careers in cybersecurity, game design, high-performance computing,
+        database analytics and machine learning, and in software development and engineering at a wide
+        variety of organizations. Others have gone on to master's and doctoral programs.
+      </p>
+    </div>
+
+    <!-- Alumni spotlights (to come): photo, class year, role and a short quote
+         for three or four alumni, with their permission. -->
+
+    <div class="row gy-4">
+      <div class="col-lg-7">
+        <h3><i class="bi bi-briefcase"></i> Recent employers</h3>
+        <ul class="chips">
+          <li>Amazon</li>
+          <li>Google</li>
+          <li>IBM</li>
+          <li>FedEx</li>
+          <li>St. Jude Children's Research Hospital</li>
+          <li>AutoZone</li>
+          <li>International Paper</li>
+          <li>The Vanguard Group</li>
+          <li>Acxiom</li>
+          <li>Real Capital Analytics</li>
+          <li>Cook Systems International</li>
+          <li>Summit Engineering</li>
+          <li>Information Systems Consultants</li>
+          <li>ARGO Data Resource Corporation</li>
+          <li>Memphis-Shelby County Schools</li>
+        </ul>
+      </div>
+      <div class="col-lg-5">
+        <h3><i class="bi bi-book"></i> Graduate school</h3>
+        <ul class="chips">
+          <li>Brown University</li>
+          <li>Carnegie Mellon University</li>
+          <li>Duke University</li>
+          <li>Georgia Tech</li>
+          <li>Northeastern University</li>
+          <li>University of North Carolina</li>
+          <li>University of Texas</li>
+          <li>University of Utah</li>
+          <li>Vanderbilt University</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Faculty ======= -->
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>Our faculty</h2>
+      <p>Professors who teach, advise and do research with our students.</p>
+    </div>
+    <div class="faculty-row">
+      {% for f in site.data.faculty %}
+      <a href="{{ relBase }}people/faculty.html">
+        <img src="{{ relBase }}assets/img/faculty/thumbs/{{ f.photo }}" alt="{{ f.name }}">
+        <span class="name">{{ f.name }}</span>
+        <span class="role">{{ f.title }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    <p class="text-center mt-4"><a class="btn-home" href="{{ relBase }}people/faculty.html">Meet the faculty</a></p>
+  </div>
+</section>

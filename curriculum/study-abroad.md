@@ -10,6 +10,9 @@ the students and the [Buckman Center for Global Engagement](https://www.rhodes.e
 fit for students and have courses that will transfer back to Rhodes.
 Our students have studied in countries all over the world including Germany, Hungary, New Zealand, Spain, and the United Kingdom.
 
+The department also runs its own faculty-led [Maymester courses](maymesters.html)
+in the United Kingdom (COMP 105) and Japan (COMP 106).
+
 ## When can I study abroad as a computer science major or minor?
 
 It is possible to study abroad during any spring or fall term, but most students study

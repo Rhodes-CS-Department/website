@@ -1,0 +1,28 @@
+---
+layout: subpage-template
+title: News and Events
+---
+{% include relbase.html %}{% comment %}
+  To post news, add a Markdown file to _news/ named YYYY-MM-DD-short-name.md:
+
+    ---
+    title: Spring 2027 course schedule posted
+    date: 2026-11-04
+    summary: One or two sentences for the homepage and this list.
+    link: curriculum/spring-2027-schedule.html   # optional
+    ---
+    Optional longer text, which gets its own page.
+
+  With `link`, the headline points there (a site path without a leading slash,
+  or a full https:// URL). Without it, the headline opens the item's own page.
+  The homepage shows the newest four items.
+{% endcomment %}
+{% assign news = site.news | sort: "date" | reverse %}
+{% for item in news %}
+{% if item.link %}{% if item.link contains "://" %}{% assign href = item.link %}{% else %}{% assign href = relBase | append: item.link %}{% endif %}{% else %}{% assign href = relBase | append: item.url | replace_first: "//", "/" %}{% endif %}
+<div class="mb-4">
+  <h4 class="mb-1"><a href="{{ href }}">{{ item.title }}</a></h4>
+  <p class="text-muted mb-1">{{ item.date | date: "%B %-d, %Y" }}</p>
+  {% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
+</div>
+{% endfor %}
