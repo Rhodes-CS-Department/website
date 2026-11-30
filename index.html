@@ -6,15 +6,22 @@ homepage: true
 # Hero photos: shown one at a time beside the text, fading to the next every 6 seconds.
 # Files are in assets/img/photos/ (1600px wide, metadata stripped); landscape photos
 # work best. With no hero_photos, the hero is text on a plain slate background.
+# Keep it to one Maymester photo per course so the rotation shows the range of what students do.
 hero_photos:
+  - file: gamejam-2025-group.jpg
+    alt: Students in matching shirts at the CS Club's Game Jam 2025
+  - file: icpc-2025-group.jpg
+    alt: Rhodes students in contest shirts at the 2025 ICPC North America Mid-Central regional programming contest
   - file: uk-enigma-demo.jpg
     alt: Students watching a museum volunteer demonstrate an Enigma machine in England
-  - file: upe-induction.jpg
-    alt: New members of Upsilon Pi Epsilon, the computing honor society, at their induction
+  - file: ghc-2025-chicago.jpg
+    alt: Rhodes students at the Cloud Gate sculpture in Chicago during the 2025 Grace Hopper Celebration
   - file: sc23-students.jpg
     alt: Rhodes students and faculty at the SC23 supercomputing conference in Denver
-  - file: uk-tnmoc-bombe.jpg
-    alt: Students looking at the rebuilt Turing Bombe at The National Museum of Computing
+  - file: tapia-2026-group.jpg
+    alt: Rhodes students at the 2026 Tapia Celebration of Diversity in Computing in Atlanta
+  - file: upe-induction.jpg
+    alt: New members of Upsilon Pi Epsilon, the computing honor society, at their induction
 ---
 {% include relbase.html %}
 <!-- ======= Hero ======= -->
@@ -38,7 +45,7 @@ hero_photos:
       <div class="col-lg-6">
         <div class="hero-photos">
           {% for p in page.hero_photos %}
-          <img src="{{ relBase }}assets/img/photos/{{ p.file }}" alt="{{ p.alt }}"{% if forloop.first %} class="active"{% endif %}>
+          <img src="{{ relBase }}assets/img/photos/{{ p.file }}" alt="{{ p.alt }}"{% if forloop.first %} class="active"{% else %} fetchpriority="low"{% endif %}>
           {% endfor %}
         </div>
       </div>
