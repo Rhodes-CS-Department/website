@@ -52,8 +52,10 @@ and enact real and powerful change.
 Rhodes students have attended the Grace Hopper Celebration, a conference for women in computing,
 and the ACM Richard Tapia Celebration of Diversity in Computing.
 
-<div class="photo-grid">
-  <figure><a href="../assets/img/photos/ghc-2025-chicago.jpg" class="portfolio-lightbox" data-gallery="conferences" title="Grace Hopper Celebration, Chicago, 2025"><img src="../assets/img/photos/thumbs/ghc-2025-chicago.jpg" alt="Rhodes students at night in front of the Cloud Gate sculpture in Chicago"></a><figcaption>Grace Hopper Celebration, Chicago, 2025</figcaption></figure>
+<!-- 2x2: each conference, then an outing in its host city -->
+<div class="photo-grid cols-2">
+  <figure><a href="../assets/img/photos/ghc-2025-concourse.jpg" class="portfolio-lightbox" data-gallery="conferences" title="Grace Hopper Celebration, Chicago, 2025"><img src="../assets/img/photos/thumbs/ghc-2025-concourse.jpg" alt="Students walking through the convention center under a Grace Hopper Celebration 2025 banner" style="object-position: 50% 40%"></a><figcaption>Grace Hopper Celebration, Chicago, 2025</figcaption></figure>
+  <figure><a href="../assets/img/photos/ghc-2025-chicago.jpg" class="portfolio-lightbox" data-gallery="conferences" title="Cloud Gate, Chicago, during Grace Hopper 2025"><img src="../assets/img/photos/thumbs/ghc-2025-chicago.jpg" alt="Rhodes students at night in front of the Cloud Gate sculpture in Chicago"></a><figcaption>Cloud Gate, during Grace Hopper 2025</figcaption></figure>
   <figure><a href="../assets/img/photos/tapia-2026-group.jpg" class="portfolio-lightbox" data-gallery="conferences" title="Tapia Conference, Atlanta, 2026"><img src="../assets/img/photos/thumbs/tapia-2026-group.jpg" alt="Rhodes students wearing Tapia Conference badges in a hotel lounge"></a><figcaption>Tapia Conference, Atlanta, 2026</figcaption></figure>
   <figure><a href="../assets/img/photos/tapia-2026-world-of-coca-cola.jpg" class="portfolio-lightbox" data-gallery="conferences" title="The World of Coca-Cola, Atlanta, during Tapia 2026"><img src="../assets/img/photos/thumbs/tapia-2026-world-of-coca-cola.jpg" alt="Four Rhodes students in front of a Coca-Cola mural at the World of Coca-Cola"></a><figcaption>The World of Coca-Cola, during Tapia 2026</figcaption></figure>
 </div>

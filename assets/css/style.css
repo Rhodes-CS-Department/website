@@ -151,6 +151,13 @@ h1, h2, h3, h4, h5, h6 {
   transition: all 0.3s;
 }
 
+/* Tighter top-level spacing on narrow desktops so "Faculty & Staff" still fits on one line */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .navbar > ul > li > a, .navbar > ul > li > a:focus {
+    padding-left: 15px;
+  }
+}
+
 .navbar a i, .navbar a:focus i {
   font-size: 12px;
   line-height: 0;
@@ -2167,6 +2174,11 @@ section.team {
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
   margin: 1.25em 0 2.5em 0;
+}
+
+/* Two columns (e.g. a 2x2 grid) */
+.photo-grid.cols-2 {
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .photo-grid figure,
