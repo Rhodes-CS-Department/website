@@ -114,8 +114,7 @@ hideheading: false
 	<h2>Staff</h2>
 	<div class="row">
 
-          <!-- Placeholder photo from the CASC scholarship article (May 2025); Graham will send a new one.
-               TODO: Graham's office and email (no source for them yet). -->
+          <!-- Placeholder photo from the CASC scholarship article (May 2025); Graham will send a new one. -->
           <div class="col-lg-6 mt-4 mt-lg-0">
             <div class="member d-flex align-items-start">
               <div class="pic"><img src="../assets/img/faculty/mcevily.jpg" class="img-fluid" alt=""></div>
@@ -124,11 +123,12 @@ hideheading: false
                 <span>Systems Administrator</span>
                 <p>Supports the department's computer labs, servers and <a href="../resources/computing-resources.html">lotus</a>, our NSF-funded research cluster.</p>
                 <p>Recipient of the <a href="https://casc.org/policy-publications/rhodes-college-system-administrator-graham-mcevily-named-2024-casc-charlie-bender-scholarship-recipient/">2024 CASC Charlie Bender Scholarship</a>.</p>
+                <p>Office: Briggs 222</p>
+                <p><a href="mailto:mcevilyg@rhodes.edu">Email</a></p>
               </div>
             </div>
           </div>
 
-          <!-- TODO: Kate's room number (her Rhodes page lists only the building). -->
           <div class="col-lg-6 mt-4 mt-lg-0">
             <div class="member d-flex align-items-start">
               <div class="pic"><img src="../assets/img/faculty/collier.jpg" class="img-fluid" alt=""></div>
