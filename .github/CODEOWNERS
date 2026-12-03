@@ -1,0 +1,5 @@
+# Every pull request into main needs an approving review from one of these people before
+# it can be merged, and merging is what deploys to cs.rhodes.edu. Phil Kirlin is the main
+# reviewer. Brian Larkins is listed too because nobody can approve their own pull request,
+# so Phil's pull requests need someone else.
+* @pkirlin @brianlarkins
