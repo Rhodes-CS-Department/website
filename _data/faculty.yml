@@ -1,0 +1,24 @@
+# Headshot row on the homepage. Keep in step with people/faculty.md.
+# Photos are 300px thumbnails in assets/img/faculty/thumbs/, made from the full
+# headshots with: magick in.jpg -auto-orient -strip -resize '300x300^' -quality 82 out.jpg
+- name: Phillip Kirlin
+  title: Associate Professor
+  photo: kirlin.jpg
+- name: Sean Kugele
+  title: Assistant Professor
+  photo: kugele.jpg
+- name: Brian Larkins
+  title: Associate Professor, Chair
+  photo: larkins.jpg
+- name: Betsy Sanders
+  title: Professor
+  photo: sanders3.jpg
+- name: Addison Schwamb
+  title: Assistant Professor
+  photo: schwamb.jpg
+- name: Matt Superdock
+  title: Assistant Professor
+  photo: superdock.jpg
+- name: Hong Xu
+  title: Assistant Professor
+  photo: xu.jpg

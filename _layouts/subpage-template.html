@@ -5,8 +5,8 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>{{ page.title }}</title>
-  <meta content="" name="description">
+  <title>{% if page.url == "/" or page.title == site.title %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+  <meta content="{{ page.description | default: site.description | strip_newlines | strip | escape }}" name="description">
   <meta content="" name="keywords">
   
   <!-- relative includes for jekyll -->
@@ -30,6 +30,7 @@
 
   <!-- Template Main CSS File -->
   <link href="{{ relBase }}assets/css/style.css" rel="stylesheet">
+  {% if page.homepage %}<link href="{{ relBase }}assets/css/home.css" rel="stylesheet">{% endif %}
 
 </head>
 
@@ -61,6 +62,7 @@
 							<li><a href="{{ relBase }}curriculum/plans.html">Sample Four-Year Plans</a></li>
 							<li><a href="{{ relBase }}curriculum/internships.html">Internships</a></li>
 							<li><a href="{{ relBase }}curriculum/study-abroad.html">Study Abroad</a></li>
+							<li><a href="{{ relBase }}curriculum/maymesters.html">Maymesters</a></li>
 							<li class="divider"><a href="#"></a></li>
 							<li><a href="{{ relBase }}curriculum/spring-2027-schedule.html">Spring 2027 Schedule</a></li>
 							<li><a href="{{ relBase }}curriculum/fall-2026-schedule.html">Fall 2026 Schedule</a></li>
@@ -75,7 +77,7 @@
 						</ul>
 					</li> bring this back once we build alumni page?--> 
 					
-					<li><a href="{{ relBase }}people/faculty.html">Faculty</a></li>
+					<li><a href="{{ relBase }}people/faculty.html">Faculty &amp; Staff</a></li>
 
 					<li><a href="{{ relBase }}research/">Research</a></li>
 					
@@ -116,6 +118,11 @@
     </div>
   </header><!-- End Header -->
   
+  {% if page.homepage %}
+  <main id="main" class="home">
+  {{ content }}
+  </main>
+  {% else %}
   <section>
   	{% if page.hideheading %}
   	<div style="margin: 0 0 1em 0;">
@@ -135,6 +142,7 @@
   	</div>
   
   </section>
+  {% endif %}
 
   <!-- ======= Footer ======= -->
   <footer id="footer">

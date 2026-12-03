@@ -108,6 +108,14 @@ h1, h2, h3, h4, h5, h6 {
   max-height: 40px;
 }
 
+/* Keep the two-line logo clear of the menu icon on phones. The logo's two
+   lines set their sizes inline as percentages of this. */
+@media (max-width: 480px) {
+  #header .logo {
+    font-size: 22px;
+  }
+}
+
 /*--------------------------------------------------------------
 # Navigation Menu
 --------------------------------------------------------------*/
@@ -141,6 +149,13 @@ h1, h2, h3, h4, h5, h6 {
   color: #556270;
   white-space: nowrap;
   transition: all 0.3s;
+}
+
+/* Tighter top-level spacing on narrow desktops so "Faculty & Staff" still fits on one line */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .navbar > ul > li > a, .navbar > ul > li > a:focus {
+    padding-left: 15px;
+  }
 }
 
 .navbar a i, .navbar a:focus i {
@@ -2147,4 +2162,87 @@ section.team {
 
 #footer .credits a:hover {
   color: white;
+}
+
+/*--------------------------------------------------------------
+# Photo galleries and figures (Maymester, clubs, research)
+# Gallery links use class="portfolio-lightbox", which main.js
+# already opens in GLightbox; data-gallery groups the photos.
+--------------------------------------------------------------*/
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 1.25em 0 2.5em 0;
+}
+
+/* Two columns (e.g. a 2x2 grid) */
+.photo-grid.cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.photo-grid figure,
+.photo-figure {
+  margin: 0;
+}
+
+.photo-grid a {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border-radius: 6px;
+  background: #eceff1;
+}
+
+.photo-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.photo-grid a:hover img {
+  transform: scale(1.04);
+}
+
+.photo-grid figcaption,
+.photo-figure figcaption {
+  margin-top: 6px;
+  color: #6c757d;
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.photo-figure {
+  max-width: 640px;
+  margin: 1em 0 1.5em 0;
+}
+
+.photo-figure img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+/* Accent button for content pages (the homepage has its own .btn-home) */
+.btn-accent {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 50px;
+  background: #d9232d;
+  color: #fff;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-accent:hover {
+  background: #e24d55;
+  color: #fff;
 }
