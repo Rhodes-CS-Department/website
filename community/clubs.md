@@ -9,8 +9,17 @@ hideheading: false
 	The Computer Science Club meets regularly to learn new computing technologies, host research talks, prepare
 	for programming contests, and have fun!
 
-	**Game Jam.** Photos from the club's Game Jam in November 2025.
+	**Game Jam.** Photos from the club's last two Game Jams, in November 2026 and November 2025.
 	<!-- TODO: a sentence about the Game Jam (how long it runs, who can join, how the games are judged). -->
+
+	<div class="photo-grid">
+	  <figure><a href="../assets/img/photos/gamejam-2026-vr.jpg" class="portfolio-lightbox" data-gallery="gamejam" title="Trying a VR game, 2026"><img src="../assets/img/photos/thumbs/gamejam-2026-vr.jpg" alt="A student in a virtual reality headset tries out a game while others work at laptops behind"></a><figcaption>Trying a VR game, 2026</figcaption></figure>
+	  <figure><a href="../assets/img/photos/gamejam-2026-team.jpg" class="portfolio-lightbox" data-gallery="gamejam" title="A team and their game"><img src="../assets/img/photos/thumbs/gamejam-2026-team.jpg" alt="Three smiling students at a table with two laptops, one showing code and the other their game"></a><figcaption>A team and their game</figcaption></figure>
+	  <figure><a href="../assets/img/photos/gamejam-2026-shark.jpg" class="portfolio-lightbox" data-gallery="gamejam" title="Shark costume optional"><img src="../assets/img/photos/thumbs/gamejam-2026-shark.jpg" alt="A student in a shark costume and a teammate pose beside a laptop showing their game's title screen"></a><figcaption>Shark costume optional</figcaption></figure>
+	  <figure><a href="../assets/img/photos/gamejam-2026-playtesting.jpg" class="portfolio-lightbox" data-gallery="gamejam" title="Faculty judging a game"><img src="../assets/img/photos/thumbs/gamejam-2026-playtesting.jpg" alt="Two faculty members try out a team's pixel-art game while judging, with a student in the background"></a><figcaption>Faculty judging a game</figcaption></figure>
+	  <figure><a href="../assets/img/photos/gamejam-2026-title-screen.jpg" class="portfolio-lightbox" data-gallery="gamejam" title="Ready to play"><img src="../assets/img/photos/thumbs/gamejam-2026-title-screen.jpg" alt="Three students pose behind a laptop showing their game's title screen, one hiding behind a phone"></a><figcaption>Ready to play</figcaption></figure>
+	  <figure><a href="../assets/img/photos/gamejam-2026-showing.jpg" class="portfolio-lightbox" data-gallery="gamejam" title="Building a 3D world"><img src="../assets/img/photos/thumbs/gamejam-2026-showing.jpg" alt="A student leans on a table beside a laptop showing a 3D scene in a game editor"></a><figcaption>Building a 3D world</figcaption></figure>
+	</div>
 
 	<div class="photo-grid">
 	  <figure><a href="../assets/img/photos/gamejam-2025-group.jpg" class="portfolio-lightbox" data-gallery="gamejam" title="Game Jam 2025"><img src="../assets/img/photos/thumbs/gamejam-2025-group.jpg" alt="Game Jam participants in matching Game Jam 2025 shirts"></a><figcaption>Game Jam 2025</figcaption></figure>
